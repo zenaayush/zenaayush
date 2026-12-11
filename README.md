@@ -11,7 +11,7 @@
 ## A B O U T   M E
 ```yaml
 name: Aayush
-role: Python Learner & AI-Assisted Web Creator
+role: Python & AI-Assisted Web Creator
 
 skills:
   learning: [Python]
